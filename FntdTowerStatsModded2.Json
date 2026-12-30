@@ -626,6 +626,53 @@
             }
         ]
     },
+	"Northstar astral": {
+        "Type": "NorthStar",
+        "Image": "rbxassetid://130966282027634",
+        "Rarity": "Christmas",
+        "PlacePrice": 500000,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.5,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 30,
+                "Damage": 100000,
+                "Cooldown": 0.5,
+                "Slow": 30,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 680000,
+                "Range": 33,
+                "Damage": 150000,
+                "Cooldown": 0.3,
+                "Slow": 30,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 122826,
+                "Range": 35,
+                "Damage": 122826,
+                "Cooldown": 0.1,
+                "Slow": 30,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 1000000,
+                "Range": 38,
+                "Damage": 200000,
+                "Cooldown": 0.3,
+                "Slow": 30,
+                "SlowTime": 0.5
+            }
+        ]
+    },
       "Golden Scott": {
         "Type": "AOE + Stun",
         "Image": "rbxassetid://132177349829512",
