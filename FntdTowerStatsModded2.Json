@@ -2140,7 +2140,7 @@
         ]
     },
 	"New Years Freddy": {
-        "Type": "AOE,
+        "Type": "AOE",
         "Image": "rbxassetid://115712377895318",
         "Rarity": "Secret",
         "PlacePrice": 600,
