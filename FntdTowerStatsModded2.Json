@@ -2139,7 +2139,7 @@
             }
         ]
     },
-	"NewYearFreddy": {
+	 "NewYearFreddy": {
         "Type": "AOE",
         "Image": "rbxassetid://115712377895318",
         "Rarity": "Secret",
